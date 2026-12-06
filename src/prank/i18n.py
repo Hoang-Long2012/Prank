@@ -28,6 +28,7 @@ def get_translation(language):
 		raise LanguageNotFoundError(
 			f"Language {language!r} does not exist."
 		)
+	# ty: ignore[no-matching-overload]
 	return gettext.translation(
 		domain=__package__,
 		localedir=locale_dir,
