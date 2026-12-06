@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a bug in Prank. The app you installed it in crashing is expected.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Please confirm Prank itself is misbehaving. An uncaught exception in your
+        application is the feature doing its job; an incorrect or missing prank
+        message may be a bug. The traceback is innocent until proven otherwise.
+  - type: input
+    id: prank-version
+    attributes:
+      label: Prank version
+      description: Which version is delivering the emotional damage?
+    required: true
+  - type: input
+    id: python-version
+    attributes:
+      label: Python version
+      description: The runtime involved in this incident.
+    required: true
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+    required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include a minimal example. Bugs have fewer places to hide in small scripts.
+      placeholder: Include a minimal code sample if possible.
+      render: python
+    required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should Prank have done?
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What did it do instead? Include any unexpected output.
+      required: true
+  - type: textarea
+    id: traceback
+    attributes:
+      label: Traceback or error output
+      description: Paste the relevant output. The traceback may be dramatic, but it is useful evidence.
+      render: text
+    required: false
