@@ -14,10 +14,12 @@ Turns every uncaught exception into emotional damage.
 
 - Does absolutely nothing useful.
 - Compatible with your worst debugging session.
-- Zero dependencies.
+- Minimal dependencies (`langcodes`).
 - Zero configuration.
 - Zero benefits.
 - Maximum emotional damage.
+- Attaches sarcastic messages directly as Python exception notes (`__notes__`).
+- Supports localized messages via `gettext` translations.
 - Rare (1%) and Ultra Rare (0.1%) messages.
 - Every exception has multiple sarcastic message variants.
 - Over 300 unique messages across common exception types.
@@ -97,10 +99,10 @@ Developer console unlocked.
 ## API
 
 ```python
-prank.install()
+prank.install(language="en")
 ```
 
-Enable prank mode.
+Enable prank mode using the specified language tag (normalized with `langcodes`, defaulting to `"en"`). Raises `prank.i18n.LanguageNotFoundError` if a non-English language has no compiled translation available.
 
 ```python
 prank.uninstall()
@@ -113,6 +115,22 @@ prank.is_installed()
 ```
 
 Returns whether prank is currently installed.
+
+```python
+from prank.i18n import get_languages
+
+get_languages()
+```
+
+Returns a list of language codes with compiled `.mo` translations available in the package locale directory.
+
+```python
+from prank.reaper import reaper
+
+reaper(want_die=True)
+```
+
+Raises a random built-in exception (excluding `BaseExceptionGroup` and `Warning` subclasses). Pass `want_die=False` for a 50% chance of surviving and returning `True`.
 
 ## FAQ
 
