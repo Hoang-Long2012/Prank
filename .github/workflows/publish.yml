@@ -1,0 +1,189 @@
+name: Publish package
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Validate and build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out tagged source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+        with:
+          enable-cache: true
+
+      - name: Install project Python
+        run: uv python install
+
+      - name: Verify tag is on main
+        run: |
+          git fetch origin main --no-tags
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+
+      - name: Install project and development dependencies
+        run: uv sync --locked
+
+      - name: Verify tag matches project and package version
+        env:
+          TAG_VERSION: ${{ github.ref_name }}
+        run: |
+          uv run --no-sync python - <<'PY'
+          import os
+          import tomllib
+          from pathlib import Path
+
+          import prank
+
+          project_version = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
+          package_version = prank.__version__
+          tag_version = os.environ["TAG_VERSION"].removeprefix("v")
+
+          if len({tag_version, project_version, package_version}) != 1:
+              raise SystemExit(
+                  f"Version mismatch: tag=v{tag_version}, "
+                  f"project.version={project_version}, "
+                  f"prank.__version__={package_version}"
+              )
+          PY
+
+      - name: Extract changelog
+        env:
+          TAG_VERSION: ${{ github.ref_name }}
+          NOTES_FILE: ${{ runner.temp }}/release-notes.md
+        run: |
+          uv run --no-sync python - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          version = os.environ["TAG_VERSION"].removeprefix("v")
+          lines = Path("CHANGELOG.md").read_text(encoding="utf-8").splitlines()
+
+          heading_re = re.compile(r"^##\s+\[?v?([^\s\]\)]+)\]?(?:\s|$|\()")
+          in_section = False
+          section_lines = []
+
+          for line in lines:
+              if line.startswith("## "):
+                  if in_section:
+                      break
+                  match = heading_re.match(line)
+                  if match and match.group(1) == version:
+                      in_section = True
+                  continue
+              if in_section:
+                  section_lines.append(line)
+
+          notes = "\n".join(section_lines).strip()
+          if not in_section or not notes:
+              raise SystemExit(f"No changelog entry found for version {version} in CHANGELOG.md")
+
+          Path(os.environ["NOTES_FILE"]).write_text(notes + "\n", encoding="utf-8")
+          PY
+
+      - name: Compile translations
+        run: |
+          if [ -d src/prank/locale ]; then
+            if ! command -v msgfmt >/dev/null 2>&1; then
+              sudo apt-get update
+              sudo apt-get install -y gettext
+            fi
+            while IFS= read -r -d '' po_file; do
+              mo_file="${po_file%.po}.mo"
+              echo "Compiling $po_file -> $mo_file"
+              msgfmt --check -o "$mo_file" "$po_file"
+              rm -f "$po_file"
+            done < <(find src/prank/locale -type f -name '*.po' -print0)
+          fi
+
+      - name: Run Ruff
+        run: uv run ruff check
+
+      - name: Run Ty
+        run: uv run ty check
+
+      - name: Run tests
+        run: uv run pytest
+
+      - name: Build distributions
+        run: uv build
+
+      - name: Validate distributions
+        run: uv run twine check dist/*
+
+      - name: Upload distributions
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: distributions
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+
+      - name: Upload release notes
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-notes
+          path: ${{ runner.temp }}/release-notes.md
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    name: Publish to PyPI
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+    environment:
+      name: pypi
+      url: https://pypi.org/p/prank
+    steps:
+      - name: Download distributions
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist/
+
+      - name: Publish distributions to PyPI
+        uses: pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33 # v1.14.2
+
+  release:
+    name: Create GitHub release
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download distributions
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist/
+
+      - name: Download release notes
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-notes
+          path: ${{ runner.temp }}/
+
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG_NAME: ${{ github.ref_name }}
+          NOTES_FILE: ${{ runner.temp }}/release-notes.md
+        run: |
+          gh release create "$TAG_NAME" dist/* \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "$TAG_NAME" \
+            --notes-file "$NOTES_FILE" \
+            --verify-tag
