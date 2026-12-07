@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Security vulnerability
+  - name: Security vulnerability (actual ones, not hurt feelings)
     url: https://github.com/Hoang-Long2012/Prank/security/advisories/new
-    about: Report security issues privately.
+    about: Report real security issues privately. Please don't open an advisory because Prank roasted your KeyError.

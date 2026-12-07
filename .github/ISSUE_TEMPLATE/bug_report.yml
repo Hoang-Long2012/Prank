@@ -1,54 +1,81 @@
 name: Bug report
-description: Report a bug in Prank. The app you installed it in crashing is expected.
+description: Report a bug in Prank. Your own code crashing is working as intended.
 title: "[Bug]: "
 body:
   - type: markdown
     attributes:
       value: >-
-        Please confirm Prank itself is misbehaving. An uncaught exception in your
-        application is the feature doing its job; an incorrect or missing prank
-        message may be a bug. The traceback is innocent until proven otherwise.
+        Before filing this, please make sure **Prank** is the one misbehaving.
+
+        If your app crashed with an uncaught exception and Prank roasted you for
+        it, congratulations — that is the entire product working as designed. If
+        Prank stayed mysteriously polite, crashed *itself* while mocking your
+        crash, or broke the joke somehow, *that* might actually be a bug.
   - type: input
     id: prank-version
     attributes:
       label: Prank version
-      description: Which version is delivering the emotional damage?
-    required: true
+      description: Which version of Prank is currently refusing to cooperate?
+      placeholder: e.g. 0.1.6 (not "latest", please check)
+    validations:
+      required: true
   - type: input
     id: python-version
     attributes:
       label: Python version
-      description: The runtime involved in this incident.
-    required: true
+      description: Which Python runtime witnessed this incident?
+      placeholder: e.g. 3.13.1
+    validations:
+      required: true
   - type: input
     id: operating-system
     attributes:
       label: Operating system
-    required: true
+      description: Where did the tragedy occur?
+      placeholder: e.g. Windows 11, macOS 15, Arch Linux (yes, you may mention it)
+    validations:
+      required: true
   - type: textarea
     id: reproduction
     attributes:
       label: Steps to reproduce
-      description: Include a minimal example. Bugs have fewer places to hide in small scripts.
-      placeholder: Include a minimal code sample if possible.
+      description: Give us a minimal script. Please don't paste your 4,000-line monolith and ask us to vibe-debug it.
+      placeholder: |
+        import prank
+
+        prank.install()
+        # insert questionable life choice here
       render: python
-    required: true
+    validations:
+      required: true
   - type: textarea
     id: expected
     attributes:
       label: Expected behavior
-      description: What should Prank have done?
+      description: What should Prank have done? (Fixing your own bug is sadly out of scope.)
+    validations:
       required: true
   - type: textarea
     id: actual
     attributes:
       label: Actual behavior
-      description: What did it do instead? Include any unexpected output.
+      description: What did it do instead? Did it crash the crash handler, swallow the roast, or—God forbid—act helpful?
+    validations:
       required: true
   - type: textarea
     id: traceback
     attributes:
       label: Traceback or error output
-      description: Paste the relevant output. The traceback may be dramatic, but it is useful evidence.
+      description: Paste the crime scene below. The traceback may be dramatic, but unlike your commit messages, it is actually useful evidence.
       render: text
-    required: false
+    validations:
+      required: false
+  - type: checkboxes
+    id: sanity-check
+    attributes:
+      label: Pre-flight reality check
+      options:
+        - label: I confirm the bug is in Prank, not because I wrote `1 / 0` and got mad at the roast.
+          required: true
+        - label: I accept that fixing this bug will still not fix my application.
+          required: false
