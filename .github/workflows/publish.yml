@@ -1,96 +1,125 @@
-name: Publish package
+name: Publish package and create GitHub release
 
 on:
   push:
     tags:
-      - "v*.*.*"
+      - "v[0-9]*"
 
 permissions:
   contents: read
 
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
-  build:
-    name: Validate and build
-    runs-on: ubuntu-latest
+  test-matrix:
+    name: Test Python ${{ matrix.python-version }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os:
+          - ubuntu-latest
+          - windows-latest
+          - macos-latest
+        python-version:
+          - "3.8"
+          - "3.9"
+          - "3.10"
+          - "3.11"
+          - "3.12"
+          - "3.13"
+          - "3.14"
+          - "3.15"
+
     steps:
-      - name: Check out tagged source
+      - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
           fetch-depth: 0
 
-      - name: Install uv
-        uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+      - name: Set up uv and Python
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
+          python-version: ${{ matrix.python-version }}
           enable-cache: true
+
+      - name: Install test dependencies
+        run: uv sync --no-default-groups --locked --group test
+
+      - name: Run pytest
+        run: uv run pytest
+
+  build:
+    name: Check and build package
+    needs: test-matrix
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+      artifact-metadata: write
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - name: Ensure tag commit is on main
+        run: |
+          tag_commit="$(git rev-parse "${GITHUB_REF}^{commit}")"
+          if ! git merge-base --is-ancestor "$tag_commit" origin/main; then
+            echo "The tagged commit must be reachable from main." >&2
+            exit 1
+          fi
+
+      - name: Check patch whitespace
+        run: git -c core.whitespace=cr-at-eol diff --check "${GITHUB_REF}^{commit}^" "${GITHUB_REF}^{commit}"
+
+      - name: Setup uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: false
 
       - name: Install project Python
         run: uv python install
 
-      - name: Verify tag is on main
-        run: |
-          git fetch origin main --no-tags
-          git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+      - name: Validate pyproject.toml
+        run: uvx validate-pyproject pyproject.toml
 
-      - name: Install project and development dependencies
-        run: uv sync --locked
+      - name: Install quality dependencies
+        run: uv sync --no-default-groups --locked --group quality
 
-      - name: Verify tag matches project and package version
-        env:
-          TAG_VERSION: ${{ github.ref_name }}
+      - name: Check tag matches package version
         run: |
-          uv run --no-sync python - <<'PY'
+          if [[ ! "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Expected a version tag in vX.Y.Z format, got: $GITHUB_REF_NAME" >&2
+            exit 1
+          fi
+          uv run python - <<'PY'
           import os
+          import prank
           import tomllib
           from pathlib import Path
 
-          import prank
+          version = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
+          tag = os.environ["GITHUB_REF_NAME"]
+          expected = f"v{version}"
+          module_version = f"v{prank.__version__}"
 
-          project_version = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
-          package_version = prank.__version__
-          tag_version = os.environ["TAG_VERSION"].removeprefix("v")
-
-          if len({tag_version, project_version, package_version}) != 1:
-              raise SystemExit(
-                  f"Version mismatch: tag=v{tag_version}, "
-                  f"project.version={project_version}, "
-                  f"prank.__version__={package_version}"
-              )
+          if tag != expected or tag != module_version:
+              raise SystemExit(f"Version mismatch: tag={tag}, project={version}, module={prank.__version__}")
           PY
 
-      - name: Extract changelog
-        env:
-          TAG_VERSION: ${{ github.ref_name }}
-          NOTES_FILE: ${{ runner.temp }}/release-notes.md
-        run: |
-          uv run --no-sync python - <<'PY'
-          import os
-          import re
-          from pathlib import Path
+      - name: Run Ruff
+        run: uv run ruff check
 
-          version = os.environ["TAG_VERSION"].removeprefix("v")
-          lines = Path("CHANGELOG.md").read_text(encoding="utf-8").splitlines()
-
-          heading_re = re.compile(r"^##\s+\[?v?([^\s\]\)]+)\]?(?:\s|$|\()")
-          in_section = False
-          section_lines = []
-
-          for line in lines:
-              if line.startswith("## "):
-                  if in_section:
-                      break
-                  match = heading_re.match(line)
-                  if match and match.group(1) == version:
-                      in_section = True
-                  continue
-              if in_section:
-                  section_lines.append(line)
-
-          notes = "\n".join(section_lines).strip()
-          if not in_section or not notes:
-              raise SystemExit(f"No changelog entry found for version {version} in CHANGELOG.md")
-
-          Path(os.environ["NOTES_FILE"]).write_text(notes + "\n", encoding="utf-8")
-          PY
+      - name: Run ty
+        run: uv run ty check .
 
       - name: Compile translations
         run: |
@@ -107,26 +136,71 @@ jobs:
             done < <(find src/prank/locale -type f -name '*.po' -print0)
           fi
 
-      - name: Run Ruff
-        run: uv run ruff check
-
-      - name: Run Ty
-        run: uv run ty check
-
-      - name: Run tests
-        run: uv run pytest
-
       - name: Build distributions
-        run: uv build
+        run: uv build --no-create-gitignore
 
-      - name: Validate distributions
+      - name: Test built wheel
+        run: |
+          uv venv --clear /tmp/test-env
+          uv pip install --python /tmp/test-env/bin/python dist/*.whl
+          cd /tmp
+          /tmp/test-env/bin/python -c "import prank"
+          rm -rf /tmp/test-env
+
+      - name: Test built sdist
+        run: |
+          uv venv --clear /tmp/test-env
+          uv pip install --python /tmp/test-env/bin/python dist/*.tar.gz
+          cd /tmp
+          /tmp/test-env/bin/python -c "import prank"
+          rm -rf /tmp/test-env
+
+      - name: Check distributions with Twine
         run: uv run twine check dist/*
+
+      - name: Generate SHA-256 checksums
+        run: |
+          cd dist
+          sha256sum * > SHA256SUMS
+          mv SHA256SUMS ..
+
+      - name: Generate artifact attestation
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: |
+            dist/*
+            SHA256SUMS
+
+      - name: Prepare release notes from changelog
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          python - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          tag = os.environ["RELEASE_TAG"]
+          version = tag.removeprefix("v")
+          changelog = Path("CHANGELOG.md").read_text(encoding="utf-8")
+          sections = re.split(r"(?m)^##\s+", changelog)
+          for section in sections[1:]:
+              heading, _, body = section.partition("\n")
+              if heading.strip() == version:
+                  notes = f"## {version}\n{body.rstrip()}\n"
+                  Path("release-notes.md").write_text(notes, encoding="utf-8")
+                  break
+          else:
+              raise SystemExit(f"No CHANGELOG.md section found for {tag}")
+          PY
 
       - name: Upload distributions
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: distributions
-          path: dist/
+          path: |
+            dist/*
+            SHA256SUMS
           if-no-files-found: error
           retention-days: 1
 
@@ -134,56 +208,69 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release-notes
-          path: ${{ runner.temp }}/release-notes.md
+          path: release-notes.md
           if-no-files-found: error
           retention-days: 1
 
   publish:
-    name: Publish to PyPI
+    name: Publish package to PyPI
     needs: build
     runs-on: ubuntu-latest
-    permissions:
-      id-token: write
     environment:
       name: pypi
       url: https://pypi.org/p/prank
+    permissions:
+      id-token: write
     steps:
       - name: Download distributions
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: distributions
-          path: dist/
+          path: .
 
-      - name: Publish distributions to PyPI
-        uses: pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33 # v1.14.2
+      - name: Publish package to PyPI
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          skip-existing: true
 
   release:
     name: Create GitHub release
-    needs: publish
+    needs: [build, publish]
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - name: Download distributions
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download distributions and release notes
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: distributions
-          path: dist/
+          path: release/
 
       - name: Download release notes
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: release-notes
-          path: ${{ runner.temp }}/
+          path: release/
 
-      - name: Create GitHub release
+      - name: Create or update GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG_NAME: ${{ github.ref_name }}
-          NOTES_FILE: ${{ runner.temp }}/release-notes.md
+          RELEASE_TAG: ${{ github.ref_name }}
         run: |
-          gh release create "$TAG_NAME" dist/* \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "$TAG_NAME" \
-            --notes-file "$NOTES_FILE" \
-            --verify-tag
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release edit "$RELEASE_TAG" \
+              --title "$RELEASE_TAG" \
+              --notes-file release/release-notes.md
+            gh release upload "$RELEASE_TAG" release/dist/* release/SHA256SUMS --clobber
+          else
+            gh release create "$RELEASE_TAG" \
+              --verify-tag \
+              --title "$RELEASE_TAG" \
+              --notes-file release/release-notes.md \
+              release/dist/* release/SHA256SUMS
+          fi

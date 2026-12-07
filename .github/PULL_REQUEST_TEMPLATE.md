@@ -5,6 +5,7 @@
 ## Testing
 
 - [ ] `git diff --check`
+- [ ] `uv run validate-pyproject pyproject.toml`
 - [ ] `uv run pytest`
 - [ ] `uv run ruff check`
 - [ ] `uv run ty check`

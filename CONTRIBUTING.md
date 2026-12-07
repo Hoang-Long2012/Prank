@@ -60,22 +60,26 @@ If your pull request makes Prank more productive than entertaining, something ha
 
 Clone the repository:
 
-```
+```bash
 git clone https://github.com/Hoang-Long2012/Prank.git
 cd Prank
 ```
 
-Create a virtual environment if desired:
+With [`uv`](https://docs.astral.sh/uv/) (recommended — uses `uv.lock` and installs dev tools like `pytest`, `ruff`, and `ty`):
 
+```bash
+uv sync
 ```
+
+Or using `venv` and `pip`:
+
+```bash
 python -m venv .venv
 ```
 
-Activate it according to your operating system.
+Activate it according to your operating system, then:
 
-Then install the project in editable mode:
-
-```
+```bash
 pip install -e .
 ```
 
@@ -91,21 +95,47 @@ Please keep the code:
 * Maintainable.
 * Simple.
 * Pythonic.
-* Consistent with the existing project.
+* Consistent with the existing project (tabs for indentation, double quotes for strings, per `[tool.ruff]` in `pyproject.toml`).
 
 Do not over-engineer a joke.
 
 If a three-line function requires a twelve-class architecture, please step away from the keyboard and reconsider your life choices.
 
+When adding new user-facing prank messages in `src/prank/__init__.py`, wrap them with `N_("...")` so they can be translated via `prank.i18n`.
+
+## Translations
+
+Prank supports localized messages via GNU `gettext` and language-tag normalization with `langcodes`:
+
+* Place translation sources at `src/prank/locale/<lang>/LC_MESSAGES/prank.po`.
+* Commit `.po` files; compiled `.mo` files are ignored by `.gitignore`.
+* To test translations locally, compile `.po` to `.mo` with `msgfmt`:
+
+```bash
+msgfmt --check -o src/prank/locale/<lang>/LC_MESSAGES/prank.mo src/prank/locale/<lang>/LC_MESSAGES/prank.po
+```
+
+During release builds, the publish workflow compiles all `.po` files into `.mo` files for packaging and excludes `.po` sources from the built distributions.
+
 ## Testing
 
-Contributions should be tested before submitting a pull request.
+Contributions should be tested and linted before submitting a pull request:
+
+```bash
+git diff --check
+uv run validate-pyproject pyproject.toml
+uv run ruff check
+uv run ty check
+uv run pytest
+```
+
+`pytest` runs with branch coverage enabled (`pytest-cov`) and requires at least 95% coverage.
 
 At minimum, verify that:
 
 1. Prank can be installed.
-2. `prank.install()` works.
-3. Uncaught exceptions still produce prank messages.
+2. `prank.install(language="en")` works and leaves `sys.excepthook` untouched if an invalid language raises `LanguageNotFoundError`.
+3. Uncaught exceptions receive prank messages via `exc_value.add_note()` without breaking the previous hook.
 4. `prank.uninstall()` works.
 5. `prank.is_installed()` reports the correct state.
 6. Normal Python exception behavior is not unnecessarily destroyed.
@@ -121,8 +151,8 @@ Before opening a pull request, please make sure that:
 * Your code works.
 * Your changes are focused.
 * Existing functionality is not unnecessarily broken.
-* You have tested your changes.
-* Your commit messages are understandable And if possible, make them funny.
+* You have run `git diff --check`, `uv run validate-pyproject pyproject.toml`, `uv run ruff check`, `uv run ty check`, and `uv run pytest`(matching `.github/PULL_REQUEST_TEMPLATE.md`).
+* Your commit messages are understandable, and if possible, make them funny.
 * You have not accidentally reinvented Python.
 
 Your pull request description should explain:
@@ -154,7 +184,7 @@ Found a bug?
 
 Excellent.
 
-Please open an issue and include:
+Please open an issue using the [Bug report template](https://github.com/Hoang-Long2012/Prank/issues/new/choose) and include:
 
 * Python version.
 * Operating system.
@@ -185,6 +215,7 @@ However, please remember that Prank has a very strict product philosophy:
 Examples of potentially acceptable features:
 
 * More sarcastic messages.
+* New or improved translations (`.po` catalogs).
 * Better exception detection.
 * More ridiculous rare messages.
 * Additional harmless Easter eggs.
@@ -272,7 +303,7 @@ it works on my machine
 
 ## Security
 
-If you discover a genuine security vulnerability, please do not publicly disclose sensitive details before there is an opportunity to address it.
+If you discover a genuine security vulnerability, please do not publicly disclose sensitive details before there is an opportunity to address it. Report security issues privately via [GitHub Security Advisories](https://github.com/Hoang-Long2012/Prank/security/advisories/new).
 
 ## License
 
