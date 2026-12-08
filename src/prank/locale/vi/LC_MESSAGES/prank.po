@@ -1,0 +1,1531 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 21:45+0700\n"
+"PO-Revision-Date: 2026-12-08 17:56+0700\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+#: src\prank\__init__.py:14
+msgid "Stack Overflow is waiting for you."
+msgstr "Stack Overflow cũng không cứu nổi bạn đâu."
+
+#: src\prank\__init__.py:15
+msgid "git blame won't save you this time."
+msgstr "Lệnh `git blame` sẽ không cứu bạn lần này đâu."
+
+#: src\prank\__init__.py:16
+msgid "Expected behavior."
+msgstr "Hành vi dự kiến."
+
+#: src\prank\__init__.py:17
+msgid "Feature, not a bug."
+msgstr "Đây là tính năng, không phải bug."
+
+#: src\prank\__init__.py:18
+msgid "I'm disappointed in you."
+msgstr "Tôi thất vọng về bạn."
+
+#: src\prank\__init__.py:19
+msgid "Fucking bug."
+msgstr "Bug chết tiệt."
+
+#: src\prank\__init__.py:20
+msgid "It worked yesterday."
+msgstr "Hôm qua nó vẫn hoạt động bình thường, có vẻ hôm nay nó không vui."
+
+#: src\prank\__init__.py:21
+msgid "Congratulations, you found another bug."
+msgstr "Chúc mừng, bạn đã tìm thấy thêm một lỗi nữa."
+
+#: src\prank\__init__.py:22
+msgid "Skill issue."
+msgstr "Thứ có vấn đề là kĩ năng của chính bạn."
+
+#: src\prank\__init__.py:23
+msgid "Have you tried turning it off and on again?"
+msgstr "Bạn đã thử tắt rồi bật lại chưa?"
+
+#: src\prank\__init__.py:24
+msgid "Who wrote this code?"
+msgstr "Ai đã viết đoạn mã này? Chính bạn, chính là bạn!"
+
+#: src\prank\__init__.py:25
+msgid "The traceback is longer than your attention span."
+msgstr "Quá trình truy tìm nguyên nhân dài hơn khả năng tập trung của bạn."
+
+#: src\prank\__init__.py:26
+msgid "Your code has chosen an unconventional interpretation of the requirements."
+msgstr "Code của bạn đã chọn một cách hiểu không thông thường về các yêu cầu."
+
+#: src\prank\__init__.py:27
+msgid "The bug was hiding in plain sight. It says hello."
+msgstr "Bug ẩn nấp ngay trước mắt. Nó đang chào bạn."
+
+#: src\prank\__init__.py:28
+msgid "The compiler called. It wants an apology."
+msgstr "Compiler đã nổi giận. Nó yêu cầu một lời xin lỗi."
+
+#: src\prank\__init__.py:29
+msgid "This is why we can't have nice deployments."
+msgstr "Đây là lý do tại sao chúng ta không thể có những triển khai suôn sẻ."
+
+#: src\prank\__init__.py:30
+msgid "The code looked confident right up until it ran."
+msgstr "Đoạn code trông có vẻ đáng tin cậy cho đến khi nó được thực thi."
+
+#: src\prank\__init__.py:31
+msgid "Somewhere, a unit test is feeling very smug."
+msgstr "Ở đâu đó, một bài unit test đang cảm thấy rất tự mãn."
+
+#: src\prank\__init__.py:32
+msgid "Your future self left a note: 'I told you so.'"
+msgstr "Chính bạn trong tương lai đã để lại một lời nhắn: \"Tôi đã nói rồi mà.\""
+
+#: src\prank\__init__.py:33
+msgid "That was a bold assumption to make in production."
+msgstr "Đó là một giả định táo bạo khi đưa ra trong production."
+
+#: src\prank\__init__.py:34
+msgid "The stack trace has entered the chat."
+msgstr "Thông tin lỗi đã được hiển thị trong khung chat."
+
+#: src\prank\__init__.py:35
+msgid "Your code has made a compelling case for more coffee."
+msgstr "Đoạn code của bạn đã đưa ra một lý lẽ thuyết phục để cần thêm cà phê."
+
+#: src\prank\__init__.py:36
+msgid "The bug tracker is about to get another entry."
+msgstr "Bug tracker sắp có thêm một mục mới."
+
+#: src\prank\__init__.py:37
+msgid "A semicolon somewhere is laughing at you."
+msgstr "Một dấu chấm phẩy nào đó đang cười nhạo bạn."
+
+#: src\prank\__init__.py:38
+msgid "This exception has excellent timing."
+msgstr "Exception này xuất hiện đúng lúc đấy."
+
+#: src\prank\__init__.py:39
+msgid "The program followed your instructions. Think about that."
+msgstr "Chương trình đã làm theo hướng dẫn của bạn. Hãy suy nghĩ về điều đó."
+
+#: src\prank\__init__.py:40
+msgid "You found the edge case. It found you first."
+msgstr "Bạn đã tìm ra exception. Nó đã tìm thấy bạn trước rồi."
+
+#: src\prank\__init__.py:41
+msgid "The code review missed one tiny detail. This one."
+msgstr "Code review đã bỏ sót một chi tiết nhỏ. Chính chi tiết này đã giúp bạn đạt trạng thái hiện tại."
+
+#: src\prank\__init__.py:42
+msgid "Your keyboard deserves a more careful typist."
+msgstr "Bàn phím của bạn xứng đáng được một người đánh máy cẩn thận hơn sử dụng."
+
+#: src\prank\__init__.py:43
+msgid "The happy path called. It doesn't know this place."
+msgstr "Happy path đã nói không. Nó không biết nơi này."
+
+#: src\prank\__init__.py:44
+msgid "That's one way to make the logs interesting."
+msgstr "Đó là một cách để làm cho log trở nên thú vị hơn."
+
+#: src\prank\__init__.py:45
+msgid "Your program has filed a formal complaint."
+msgstr "Chương trình của bạn đã gửi đơn khiếu nại production."
+
+#: src\prank\__init__.py:46
+msgid "The bug is reproducible. Your explanation isn't."
+msgstr "Bug này có thể tái hiện được. Còn lời giải thích của bạn thì không."
+
+#: src\prank\__init__.py:47
+msgid "Well, at least the failure is consistent."
+msgstr "Ít nhất thì bug này cũng xảy ra đều đặn."
+
+#: src\prank\__init__.py:48
+msgid "Today's lesson is sponsored by runtime errors."
+msgstr "Bài học hôm nay được tài trợ bởi các bug lúc runtime."
+
+#: src\prank\__init__.py:49
+msgid "This is a great opportunity to inspect the code you just wrote."
+msgstr "Đây là cơ hội tuyệt vời để kiểm tra lại đoạn code bạn vừa viết."
+
+#: src\prank\__init__.py:50
+msgid "The deploy went fine in the other timeline."
+msgstr "Deploy diễn ra suôn sẻ ở một timeline khác."
+
+#: src\prank\__init__.py:51
+msgid "The exception is temporary. The screenshot is forever."
+msgstr "Bug này chỉ là tạm thời. Screenshot thì tồn tại vĩnh viễn."
+
+#: src\prank\__init__.py:52
+msgid "Your code has discovered a new way to be wrong."
+msgstr "Code của bạn đã phát hiện ra một cách sai mới."
+
+#: src\prank\__init__.py:53
+msgid "No worries, the traceback only looks disappointed."
+msgstr "Đừng lo, traceback chỉ thể hiện sự thất vọng mà thôi."
+
+#: src\prank\__init__.py:57
+msgid "This message has a 1% drop rate."
+msgstr "Tin nhắn này có tỷ lệ rơi là 1%."
+
+#: src\prank\__init__.py:58
+msgid "The debugger is judging you."
+msgstr "Debugger đang đánh giá bạn."
+
+#: src\prank\__init__.py:59
+msgid "Congratulations, you found the developer's secret."
+msgstr "Chúc mừng, bạn đã tìm ra bí mật của dev."
+
+#: src\prank\__init__.py:60
+msgid "Error successfully generated."
+msgstr "Bug đã được tạo thành công."
+
+#: src\prank\__init__.py:61
+msgid "Please don't report this."
+msgstr "Vui lòng đừng báo cáo điều này."
+
+#: src\prank\__init__.py:62
+msgid "The universe has decided against your code today."
+msgstr "Hôm nay, vũ trụ đã phản đối code của bạn."
+
+#: src\prank\__init__.py:63
+msgid "Trust me, it's not DNS... probably."
+msgstr "Tin tôi đi, chắc không phải do DNS đâu..."
+
+#: src\prank\__init__.py:64
+msgid "This exception is sponsored by coffee."
+msgstr "Exception này được tài trợ bởi cà phê."
+
+#: src\prank\__init__.py:65
+msgid "404: Motivation not found."
+msgstr "404: Không tìm thấy động lực."
+
+#: src\prank\__init__.py:66
+msgid "Your bug has evolved."
+msgstr "Bug của bạn đã tiến hóa."
+
+#: src\prank\__init__.py:67
+msgid "Congratulations. This bug unlocks the secret ending."
+msgstr "Chúc mừng. Bug này mở khóa đoạn kết bí mật."
+
+#: src\prank\__init__.py:68
+msgid "You weren't supposed to see this."
+msgstr "Bạn không nên nhìn thấy điều này."
+
+#: src\prank\__init__.py:69
+msgid "Developer mode activated."
+msgstr "Chế độ nhà phát triển đã được kích hoạt."
+
+#: src\prank\__init__.py:70
+msgid "The bug is now self-aware."
+msgstr "Bug giờ đã tự nhận thức được bản thân."
+
+#: src\prank\__init__.py:71
+msgid "Achievement unlocked: Segmentation Imagination."
+msgstr "Thành tích đã được mở khóa: Segmentation Imagination."
+
+#: src\prank\__init__.py:72
+msgid "The bug has been promoted to a feature request."
+msgstr "Bug này đã trở thành tính năng."
+
+#: src\prank\__init__.py:73
+msgid "Your debugger has seen things no debugger should see."
+msgstr "Debugger của bạn đã chứng kiến những điều mà không debugger nào nên chứng kiến."
+
+#: src\prank\__init__.py:74
+msgid "This error was hand-crafted for your current level of confidence."
+msgstr "Bug này được cố tình tạo ra dựa trên mức độ tự tin hiện tại của bạn."
+
+#: src\prank\__init__.py:75
+msgid "The exception has excellent taste in timing."
+msgstr "Exception này có gu thẩm mỹ tuyệt vời về thời điểm."
+
+#: src\prank\__init__.py:76
+msgid "You found the one path nobody tested. Impressive."
+msgstr "Bạn đã tìm ra con đường mà chưa ai từng thử. Thật ấn tượng."
+
+#: src\prank\__init__.py:77
+msgid "Somewhere, a rubber duck just shook its head."
+msgstr "Ở đâu đó, một chú vịt cao su chỉ biết lắc đầu."
+
+#: src\prank\__init__.py:78
+msgid "This message is rarer than a bug-free Friday deploy."
+msgstr "Thông báo này hiếm gặp hơn cả việc deploy production không lỗi vào thứ Sáu."
+
+#: src\prank\__init__.py:79
+msgid "The logs requested privacy at this time."
+msgstr "Log yêu cầu được bảo mật vào thời điểm này."
+
+#: src\prank\__init__.py:80
+msgid "Your code has achieved sentience and chose violence."
+msgstr "Code của bạn đã có ý thức và lựa chọn bạo lực."
+
+#: src\prank\__init__.py:81
+msgid "A mysterious force suggested you read the traceback."
+msgstr "Một thế lực bí ẩn đã gợi ý bạn đọc traceback."
+
+#: src\prank\__init__.py:85
+msgid "You have been chosen."
+msgstr "Bạn đã được chọn."
+
+#: src\prank\__init__.py:86
+msgid "Developer console unlocked."
+msgstr "Đã mở khóa bảng điều khiển dành cho nhà phát triển."
+
+#: src\prank\__init__.py:87
+msgid "Thanks for finding me."
+msgstr "Cảm ơn vì đã tìm thấy tôi."
+
+#: src\prank\__init__.py:88
+msgid "This line exists solely for people with terrible luck."
+msgstr "Dòng này chỉ dành riêng cho những người có vận rủi khủng khiếp."
+
+#: src\prank\__init__.py:89
+msgid "The exception has signed your commit with its own name."
+msgstr "Exception này đã ký vào commit của bạn bằng chính tên của nó."
+
+#: src\prank\__init__.py:90
+msgid "An error this rare deserves its own postmortem."
+msgstr "Một bug hiếm gặp như vậy xứng đáng được phân tích kỹ lưỡng sau khi xảy ra."
+
+#: src\prank\__init__.py:91
+msgid "The bug has achieved legendary status."
+msgstr "Bug này đã đạt đến mức độ huyền thoại."
+
+#: src\prank\__init__.py:92
+msgid "The debugger whispers: 'there is no spoon.'"
+msgstr "Debugger thì thầm: 'Không có cái thìa nào ở đây cả.'"
+
+#: src\prank\__init__.py:93
+msgid "You have unlocked the developer's disappointed silence."
+msgstr "Bạn đã phá vỡ sự im lặng đầy thất vọng của dev."
+
+#: src\prank\__init__.py:98
+msgid "Math is hard."
+msgstr "Toán có vẻ rất khó nhỉ?"
+
+#: src\prank\__init__.py:99
+msgid "You divided by zero. Some days are just not your day."
+msgstr "Bạn đã chia cho số không. Có những ngày đơn giản là không phải ngày may mắn của bạn."
+
+#: src\prank\__init__.py:100
+msgid "The calculator has left the building."
+msgstr "Máy tính đã rời khỏi tòa nhà."
+
+#: src\prank\__init__.py:101
+msgid "Division by zero: a classic act of rebellion."
+msgstr "Phép chia cho số không: một hành động nổi loạn kinh điển."
+
+#: src\prank\__init__.py:102
+msgid "Zero is not a valid emotional support number."
+msgstr "Số 0 không phải là số điện thoại hỗ trợ tinh thần hợp lệ."
+
+#: src\prank\__init__.py:103
+msgid "Even mathematics has given up on you."
+msgstr "Ngay cả toán học cũng đã bỏ rơi bạn rồi."
+
+#: src\prank\__init__.py:106
+msgid "The file has successfully escaped."
+msgstr "File đã chốn thoát thành công."
+
+#: src\prank\__init__.py:107
+msgid "This file is currently on a long vacation."
+msgstr "File này hiện đang trong kỳ nghỉ dài."
+
+#: src\prank\__init__.py:108
+msgid "The path you've chosen is spiritually absent."
+msgstr "Con đường bạn đã chọn thiếu đi yếu tố tâm linh."
+
+#: src\prank\__init__.py:109
+msgid "Your file is not in the building anymore."
+msgstr "File của bạn hiện không còn ở trên disk nữa."
+
+#: src\prank\__init__.py:110
+msgid "The operating system has no idea where that thing went."
+msgstr "Hệ điều hành không hề biết nó đã đi đâu."
+
+#: src\prank\__init__.py:111
+msgid "This path has entered the witness protection program."
+msgstr "Path này đã được đưa vào chương trình bảo vệ nhân chứng."
+
+#: src\prank\__init__.py:114
+msgid "Coward."
+msgstr "Đồ hèn nhát."
+
+#: src\prank\__init__.py:115
+msgid "You pressed Ctrl+C in a moment of weakness."
+msgstr "Bạn đã nhấn tổ hợp phím Ctrl+C trong một khoảnh khắc yếu lòng."
+
+#: src\prank\__init__.py:116
+msgid "The program heard your panic and stopped."
+msgstr "Chương trình đã nghe thấy tiếng bạn hoảng sợ và dừng lại."
+
+#: src\prank\__init__.py:117
+msgid "You gave up on the process. It did not return the favor."
+msgstr "Bạn đã từ bỏ process này. Và nó không đáp lại sự giúp đỡ của bạn."
+
+#: src\prank\__init__.py:118
+msgid "Interrupting a program is not a personality trait."
+msgstr "Việc ngắt lời một chương trình không phải là một đặc điểm tính cách."
+
+#: src\prank\__init__.py:119
+msgid "The keyboard has judged your resolve."
+msgstr "Bàn phím đã đánh giá quyết tâm của bạn."
+
+#: src\prank\__init__.py:122
+msgid "Have you considered downloading more RAM?"
+msgstr "Bạn đã cân nhắc việc nâng cấp thêm RAM chưa?"
+
+#: src\prank\__init__.py:123
+msgid "The machine is tired of your ambition."
+msgstr "Cỗ máy đã mệt mỏi với tham vọng của bạn rồi."
+
+#: src\prank\__init__.py:124
+msgid "This process has exceeded the memory of reality."
+msgstr "Process này đã vượt quá khả năng ghi nhớ hiện thực."
+
+#: src\prank\__init__.py:125
+msgid "Your code has become a memory goblin."
+msgstr "Code của bạn đã trở thành một con yêu tinh bộ nhớ."
+
+#: src\prank\__init__.py:126
+msgid "The machine is now in a full-blown existential crisis."
+msgstr "Cỗ máy hiện đang rơi vào một cuộc khủng hoảng hiện sinh toàn diện."
+
+#: src\prank\__init__.py:127
+msgid "It appears your variables are overachieving."
+msgstr "Có vẻ như các biến của bạn đang hoạt động vượt trội so với kỳ vọng."
+
+#: src\prank\__init__.py:130
+msgid "Have you tried recursing less?"
+msgstr "Bạn đã thử sử dụng một cách ít đệ quy hơn chưa?"
+
+#: src\prank\__init__.py:131
+msgid "The recursion rabbit hole has gone too deep."
+msgstr "Vấn đề về đệ quy đã đi quá xa rồi."
+
+#: src\prank\__init__.py:132
+msgid "Infinite recursion is a lifestyle choice, apparently."
+msgstr "Đệ quy vô hạn dường như là một lựa chọn lối sống."
+
+#: src\prank\__init__.py:133
+msgid "Your function found the bottomless pit."
+msgstr "Hàm của bạn đã tìm thấy vực sâu không đáy."
+
+#: src\prank\__init__.py:134
+msgid "The stack is now participating in a dramatic collapse."
+msgstr "Hiện tại, call stack đang trải qua một sự sụp đổ ngoạn mục."
+
+#: src\prank\__init__.py:135
+msgid "This recursion has gone beyond the cartoon stage."
+msgstr "Sự đệ quy này đã đạt tới level hoạt hình rồi."
+
+#: src\prank\__init__.py:138
+msgid "The OS said no."
+msgstr "Hệ điều hành đã nói không."
+
+#: src\prank\__init__.py:139
+msgid "The operating system has a boundary issue."
+msgstr "Hệ điều hành có vấn đề về ranh giới."
+
+#: src\prank\__init__.py:140
+msgid "You are not allowed to touch that file."
+msgstr "Bạn không được phép động vào file đó."
+
+#: src\prank\__init__.py:141
+msgid "The system is enforcing a personal boundary."
+msgstr "Hệ thống này đang thực thi một ranh giới cá nhân."
+
+#: src\prank\__init__.py:142
+msgid "Security says: no, and means it."
+msgstr "Bộ phận an ninh nói: không, và họ thực sự có ý đó."
+
+#: src\prank\__init__.py:143
+msgid "Access denied. The universe has rules."
+msgstr "Quyền truy cập bị từ chối. Vũ trụ có những quy luật riêng."
+
+#: src\prank\__init__.py:146
+msgid "Maybe None isn't what you thought it was."
+msgstr "Có lẽ None không giống như bạn nghĩ."
+
+#: src\prank\__init__.py:147
+msgid "That object has no idea what you're asking for."
+msgstr "Object đó không hề biết bạn đang yêu cầu điều gì."
+
+#: src\prank\__init__.py:148
+msgid "Attribute access: 0% confidence."
+msgstr "Quyền truy cập thuộc tính: Độ tin cậy 0%."
+
+#: src\prank\__init__.py:149
+msgid "The object has decided to be a mystery today."
+msgstr "Hôm nay, object đó quyết định trở thành một bí ẩn."
+
+#: src\prank\__init__.py:150
+msgid "This attribute was never invited to the party."
+msgstr "Attribute này chưa bao giờ được mời đến bữa tiệc."
+
+#: src\prank\__init__.py:151
+msgid "No attribute found. The object is keeping secrets."
+msgstr "Không tìm thấy attribute nào. Object đang giữ bí mật."
+
+#: src\prank\__init__.py:154
+msgid "The key has gone on vacation."
+msgstr "Key đó đang đi nghỉ mát."
+
+#: src\prank\__init__.py:155
+msgid "That dictionary key has left the chat."
+msgstr "Key đó đã biến mất khỏi cuộc trò chuyện."
+
+#: src\prank\__init__.py:156
+msgid "The map says the value is somewhere else."
+msgstr "Bản đồ cho thấy giá trị đó nằm ở một vị trí khác."
+
+#: src\prank\__init__.py:157
+msgid "Your dictionary has decided to be unhelpful."
+msgstr "Dict của bạn bỗng dưng trở nên vô dụng."
+
+#: src\prank\__init__.py:158
+msgid "That key is currently refusing all contact."
+msgstr "Key đó hiện đang từ chối mọi kết nối."
+
+#: src\prank\__init__.py:159
+msgid "The mapping has expired emotionally."
+msgstr "Mối liên hệ về mặt cảm xúc đã chấm dứt."
+
+#: src\prank\__init__.py:162
+msgid "pip install hope"
+msgstr "pip install hope"
+
+#: src\prank\__init__.py:163
+msgid "The dependency politely declined."
+msgstr "Dependency đã lịch sự từ chối."
+
+#: src\prank\__init__.py:164
+msgid "A module named 'this' does not exist."
+msgstr "Module có tên 'this' không tồn tại."
+
+#: src\prank\__init__.py:165
+msgid "The library is currently hiding from you."
+msgstr "Thư viện này hiện đang ẩn mình khỏi bạn."
+
+#: src\prank\__init__.py:166
+msgid "Import failed. The environment has opinions."
+msgstr "Quá trình import thất bại. Environment có ý kiến ​​riêng."
+
+#: src\prank\__init__.py:167
+msgid "Python cannot find your missing companion module."
+msgstr "Python không thể tìm thấy module bị thiếu của bạn."
+
+#: src\prank\__init__.py:170
+msgid "Your assumptions were... optimistic."
+msgstr "Những giả định của bạn... quá lạc quan rồi."
+
+#: src\prank\__init__.py:171
+msgid "Reality has disagreed with your hypothesis."
+msgstr "Thực tế đã chứng minh điều ngược lại với giả thuyết của bạn."
+
+#: src\prank\__init__.py:172
+msgid "The assertion was stronger than your confidence."
+msgstr "Lời khẳng định đó mạnh mẽ hơn cả sự tự tin của bạn."
+
+#: src\prank\__init__.py:173
+msgid "Your code has been challenged by facts."
+msgstr "Code của bạn đã bị thách thức bởi thực tế."
+
+#: src\prank\__init__.py:174
+msgid "An assumption failed. The truth won."
+msgstr "Một giả định đã sai. Sự thật đã chiến thắng."
+
+#: src\prank\__init__.py:175
+msgid "The assertion found your confidence lacking."
+msgstr "Lời nhận định đó cho thấy bạn thiếu tự tin."
+
+#: src\prank\__init__.py:178
+msgid "Those types were never meant to be together."
+msgstr "Hai kiểu người đó vốn dĩ không bao giờ giống nhau."
+
+#: src\prank\__init__.py:179
+msgid "The type system has filed a complaint."
+msgstr "Type system đã đệ đơn khiếu nại."
+
+#: src\prank\__init__.py:180
+msgid "Python is refusing to be creative today."
+msgstr "Hôm nay Python lại tỏ ra không chịu sáng tạo."
+
+#: src\prank\__init__.py:181
+msgid "The types have turned against each other."
+msgstr "Các phe phái đã quay lưng chống lại nhau."
+
+#: src\prank\__init__.py:182
+msgid "This operation was built on incompatible vibes."
+msgstr "Chiến dịch này được xây dựng trên nền tảng những cảm xúc trái ngược."
+
+#: src\prank\__init__.py:183
+msgid "Data types are not sharing the same worldview."
+msgstr "Các kiểu dữ liệu không có cùng quan điểm về thế giới."
+
+#: src\prank\__init__.py:186
+msgid "That index is beyond the horizon."
+msgstr "Index đó nằm ngoài tầm với."
+
+#: src\prank\__init__.py:187
+msgid "The list has no interest in your ambition."
+msgstr "List này không quan tâm đến tham vọng của bạn."
+
+#: src\prank\__init__.py:188
+msgid "Your index is trying to escape the bounds."
+msgstr "Index của bạn đang cố gắng vượt quá giới hạn."
+
+#: src\prank\__init__.py:189
+msgid "The sequence has politely told you to stop."
+msgstr "Sequence đó đã lịch sự yêu cầu bạn dừng lại."
+
+#: src\prank\__init__.py:190
+msgid "Your list is shorter than your dreams."
+msgstr "List của bạn ngắn hơn cả ước mơ của bạn."
+
+#: src\prank\__init__.py:191
+msgid "The index is no longer in this dimension."
+msgstr "Index này không còn nằm trong chiều không gian này nữa."
+
+#: src\prank\__init__.py:194
+msgid "Did you forget to introduce yourself?"
+msgstr "Bạn quên giới thiệu bản thân rồi?"
+
+#: src\prank\__init__.py:195
+msgid "That variable has not been born yet."
+msgstr "Biến đó vẫn chưa xuất hiện."
+
+#: src\prank\__init__.py:196
+msgid "You referenced a name that never existed."
+msgstr "Bạn đã nhắc đến một cái tên chưa từng tồn tại."
+
+#: src\prank\__init__.py:197
+msgid "The variable exists only in your imagination."
+msgstr "Biến đó chỉ tồn tại trong trí tưởng tượng của bạn."
+
+#: src\prank\__init__.py:198
+msgid "You tried to use a name with no legal identity."
+msgstr "Bạn đã cố gắng sử dụng một tên không có giá trị pháp lý."
+
+#: src\prank\__init__.py:199
+msgid "Somebody forgot to declare this character."
+msgstr "Ai đó đã quên khai báo nhân vật này."
+
+#: src\prank\__init__.py:202
+msgid "Future you will deal with this."
+msgstr "Bạn của tương lai sẽ phải đối mặt với điều này."
+
+#: src\prank\__init__.py:203
+msgid "This feature exists in theory only."
+msgstr "Tính năng này chỉ tồn tại trên lý thuyết."
+
+#: src\prank\__init__.py:204
+msgid "The code was never finished, but the bug is."
+msgstr "Đoạn code chưa bao giờ được hoàn thiện, nhưng lỗi thì đã được khắc phục."
+
+#: src\prank\__init__.py:205
+msgid "This method has not yet discovered purpose."
+msgstr "Method này vẫn chưa tìm ra mục đích sử dụng."
+
+#: src\prank\__init__.py:206
+msgid "The author left TODOs in the shape of this error."
+msgstr "Tác giả đã để lại các TODO dưới dạng lỗi này."
+
+#: src\prank\__init__.py:207
+msgid "A half-finished idea is now haunting your runtime."
+msgstr "Một ý tưởng dang dở hiện đang ám ảnh quá trình chạy chương trình của bạn."
+
+#: src\prank\__init__.py:210
+msgid "Patience.exe has stopped responding."
+msgstr "Patience.exe đã ngừng phản hồi."
+
+#: src\prank\__init__.py:211
+msgid "The network took a very long coffee break."
+msgstr "Mạng đã tạm nghỉ uống cà phê rất lâu."
+
+#: src\prank\__init__.py:212
+msgid "The operation timed out and left you hanging."
+msgstr "Thao tác đã hết thời gian và khiến bạn bị treo máy."
+
+#: src\prank\__init__.py:213
+msgid "The server has decided not to answer today."
+msgstr "Server đã quyết định không trả lời hôm nay."
+
+#: src\prank\__init__.py:214
+msgid "Your request has gone to the void."
+msgstr "Yêu cầu của bạn đã đi vào hư không."
+
+#: src\prank\__init__.py:215
+msgid "This call is still waiting for a miracle."
+msgstr "Cuộc gọi này vẫn đang chờ một phép màu."
+
+#: src\prank\__init__.py:218
+msgid "Your bytes are speaking another language."
+msgstr "Các byte của bạn đang nói một ngôn ngữ khác."
+
+#: src\prank\__init__.py:219
+msgid "The text was encoded with bad manners."
+msgstr "Văn bản này được mã hóa với ngôn từ thiếu lịch sự."
+
+#: src\prank\__init__.py:220
+msgid "Unicode had an unexpected opinion."
+msgstr "Unicode đã đưa ra một quan điểm bất ngờ."
+
+#: src\prank\__init__.py:221
+msgid "Your bytes are not speaking plain English."
+msgstr "Các byte của bạn không nói tiếng Anh đơn giản."
+
+#: src\prank\__init__.py:222
+msgid "The decoding process has become a cultural conflict."
+msgstr "Quá trình giải mã đã trở thành một cuộc xung đột văn hóa."
+
+#: src\prank\__init__.py:223
+msgid "This string has been encoded by a very rude algorithm."
+msgstr "Chuỗi ký tự này đã được mã hóa bằng một thuật toán rất thô lỗ."
+
+#: src\prank\__init__.py:226
+msgid "Unicode strikes again."
+msgstr "Unicode lại gây chuyện nữa rồi."
+
+#: src\prank\__init__.py:227
+msgid "Your text cannot be represented in this format."
+msgstr "Văn bản của bạn không thể được hiển thị ở định dạng này."
+
+#: src\prank\__init__.py:228
+msgid "The characters refused to fit."
+msgstr "Các kí tự không chịu hợp nhất."
+
+#: src\prank\__init__.py:229
+msgid "The output device has rejected your personality."
+msgstr "Thiết bị đầu ra đã từ chối cá tính của bạn."
+
+#: src\prank\__init__.py:230
+msgid "Unicode is not feeling cooperative."
+msgstr "Unicode có vẻ không hợp tác."
+
+#: src\prank\__init__.py:231
+msgid "This encoding format has a personal vendetta."
+msgstr "Định dạng mã hóa này có mối thù cá nhân với bạn."
+
+#: src\prank\__init__.py:234
+msgid "Lost in translation."
+msgstr "Mất mát trong quá trình dịch thuật."
+
+#: src\prank\__init__.py:235
+msgid "The interpreter could not translate the vibes."
+msgstr "Interpreter không thể truyền tải được ý nghĩa của bạn."
+
+#: src\prank\__init__.py:236
+msgid "Unicode is not in the mood for that conversion."
+msgstr "Unicode không sẵn lòng thực hiện chuyển đổi đó."
+
+#: src\prank\__init__.py:237
+msgid "This text has no passport to the target encoding."
+msgstr "Văn bản này không có giấy phép chuyển đổi sang mã hóa mục tiêu."
+
+#: src\prank\__init__.py:238
+msgid "The Unicode gods have denied your request."
+msgstr "Các vị thần Unicode đã từ chối yêu cầu của bạn."
+
+#: src\prank\__init__.py:239
+msgid "The translation layer has gone rogue."
+msgstr "Lớp dịch thuật đã hoạt động bất thường."
+
+#: src\prank\__init__.py:242
+msgid "Unicode is once again reminding us who's boss."
+msgstr "Unicode lại một lần nữa nhắc nhở chúng ta ai mới là người nắm quyền."
+
+#: src\prank\__init__.py:243
+msgid "The bytes are trying to cause trouble."
+msgstr "Các byte này đang cố gắng gây rắc rối."
+
+#: src\prank\__init__.py:244
+msgid "Your encoding assumptions have been challenged."
+msgstr "Các giả định về mã hóa của bạn đã bị thách thức."
+
+#: src\prank\__init__.py:245
+msgid "This text has entered a character crisis."
+msgstr "Văn bản này đang rơi vào khủng hoảng về tính cách."
+
+#: src\prank\__init__.py:246
+msgid "Unicode is not accepting your explanation."
+msgstr "Unicode không chấp nhận lời giải thích của bạn."
+
+#: src\prank\__init__.py:247
+msgid "A byte sequence has chosen chaos."
+msgstr "Một chuỗi byte đã chọn sự hỗn loạn."
+
+#: src\prank\__init__.py:250
+msgid "Right type. Wrong value."
+msgstr "Đúng kiểu dữ liệu. Sai giá trị."
+
+#: src\prank\__init__.py:251
+msgid "The value is valid in theory, invalid in practice."
+msgstr "Giá trị này đúng về mặt lý thuyết, nhưng không đúng trong thực tế."
+
+#: src\prank\__init__.py:252
+msgid "This value has been rejected by reality."
+msgstr "Giá trị này đã bị thực tế bác bỏ."
+
+#: src\prank\__init__.py:253
+msgid "A good value, in all the wrong circumstances."
+msgstr "Giá trị tốt, nhưng lại ở trong một hoàn cảnh hoàn toàn không phù hợp."
+
+#: src\prank\__init__.py:254
+msgid "This input has the wrong energy."
+msgstr "Dữ liệu đầu vào này có mức năng lượng không chính xác."
+
+#: src\prank\__init__.py:255
+msgid "The value is trying to be a different kind of variable."
+msgstr "Giá trị này đang cố gắng trở thành một loại biến khác."
+
+#: src\prank\__init__.py:258
+msgid "The pipe has retired."
+msgstr "Pipe đã ngừng hoạt động."
+
+#: src\prank\__init__.py:259
+msgid "The output stream has quit the chat."
+msgstr "Luồng đầu ra đã thoát khỏi cuộc trò chuyện."
+
+#: src\prank\__init__.py:260
+msgid "The connection ended before the message did."
+msgstr "Kết nối bị ngắt trước khi tin nhắn được gửi đi."
+
+#: src\prank\__init__.py:261
+msgid "The pipe has chosen a dramatic exit."
+msgstr "Pipe đã chọn một lối thoát đầy kịch tính."
+
+#: src\prank\__init__.py:262
+msgid "The stream is tired of being used."
+msgstr "Luồng dữ liệu đã quá mệt mỏi vì bị sử dụng quá nhiều."
+
+#: src\prank\__init__.py:263
+msgid "A broken pipe is just a relationship gone cold."
+msgstr "Broken pipe chỉ đơn giản là một mối quan hệ đã nguội lạnh."
+
+#: src\prank\__init__.py:266
+msgid "The operating system chose violence."
+msgstr "Hệ điều hành đã sự chọn bạo lực."
+
+#: src\prank\__init__.py:267
+msgid "The OS is not feeling cooperative today."
+msgstr "Hệ điều hành hôm nay không được hợp tác cho lắm."
+
+#: src\prank\__init__.py:268
+msgid "Something below Python has a problem."
+msgstr "Có vẻ như có vấn đề gì đó ở dưới Python."
+
+#: src\prank\__init__.py:269
+msgid "The system layer is throwing a tantrum."
+msgstr "Lớp hệ thống đang nổi cơn thịnh nộ."
+
+#: src\prank\__init__.py:270
+msgid "Your program met the OS and did not win."
+msgstr "Chương trình của bạn đã đáp ứng yêu cầu của hệ điều hành nhưng không giành chiến thắng."
+
+#: src\prank\__init__.py:271
+msgid "The kernel has entered a mood."
+msgstr "Nhân hệ điều hành đang trong một trạng thái tâm trạng đặc biệt."
+
+#: src\prank\__init__.py:274
+msgid "Runtime had a bad day."
+msgstr "Runtime đã có một ngày tồi tệ."
+
+#: src\prank\__init__.py:275
+msgid "Something happened at runtime, and it was not graceful."
+msgstr "Đã xảy ra lỗi trong quá trình thực thi và nó không được xử lý mượt mà."
+
+#: src\prank\__init__.py:276
+msgid "The program has entered an unfortunate chapter."
+msgstr "Chương trình đã bước vào một giai đoạn không may."
+
+#: src\prank\__init__.py:277
+msgid "Your code survived execution and then immediately betrayed you."
+msgstr "Code của bạn đã chạy thành công nhưng ngay lập tức phản bội bạn."
+
+#: src\prank\__init__.py:278
+msgid "The runtime is now asking for a therapist."
+msgstr "Hệ thống hiện đang yêu cầu một bác sĩ."
+
+#: src\prank\__init__.py:279
+msgid "The application has become a cautionary tale."
+msgstr "Ứng dụng này đã trở thành một bài học cảnh tỉnh."
+
+#: src\prank\__init__.py:282
+msgid "The input gave up."
+msgstr "Quá trình nhập liệu đã thất bại."
+
+#: src\prank\__init__.py:283
+msgid "The file ended before the program did."
+msgstr "File đã kết thúc trước khi chương trình kết thúc."
+
+#: src\prank\__init__.py:284
+msgid "The stream reached the end and so did your patience."
+msgstr "Luồng stream đã cạn, và sự kiên nhẫn của bạn cũng vậy."
+
+#: src\prank\__init__.py:285
+msgid "The input ended with unexpected finality."
+msgstr "Quá trình nhập liệu kết thúc một cách bất ngờ."
+
+#: src\prank\__init__.py:286
+msgid "Your data stream ran out of excuses."
+msgstr "Luồng dữ liệu của bạn đã hết lý do biện minh rồi."
+
+#: src\prank\__init__.py:287
+msgid "The source has closed early, like a bad farewell."
+msgstr "Nguồn tin đã ngừng hoạt động sớm, như một lời tạm biệt buồn bã."
+
+#: src\prank\__init__.py:290
+msgid "Congratulations, you found infinity."
+msgstr "Chúc mừng, bạn đã tìm thấy vô cực."
+
+#: src\prank\__init__.py:291
+msgid "The number has exceeded the mood of the system."
+msgstr "Con số này đã vượt quá khả năng chịu đựng của hệ thống."
+
+#: src\prank\__init__.py:292
+msgid "This arithmetic operation got too ambitious."
+msgstr "Phép toán số học này đã trở nên quá tham vọng."
+
+#: src\prank\__init__.py:293
+msgid "Your integer has gone beyond the limits of reality."
+msgstr "Số nguyên bạn đưa ra đã vượt quá giới hạn của thực tế."
+
+#: src\prank\__init__.py:294
+msgid "The number is trying to escape the container."
+msgstr "Con số đang cố gắng thoát ra khỏi thùng chứa."
+
+#: src\prank\__init__.py:295
+msgid "This calculation is a little too much for the universe."
+msgstr "Phép tính này hơi quá sức đối với vũ trụ."
+
+#: src\prank\__init__.py:298
+msgid "Python couldn't even parse your creativity."
+msgstr "Ngay cả Python cũng không thể phân tích được sự sáng tạo của bạn."
+
+#: src\prank\__init__.py:299
+msgid "The code was written in a language only the parser hates."
+msgstr "Đoạn mã được viết bằng một ngôn ngữ mà chỉ có parser là không thích."
+
+#: src\prank\__init__.py:300
+msgid "Syntax is not optional, even for genius ideas."
+msgstr "Cú pháp là điều bắt buộc, ngay cả đối với những ý tưởng thiên tài."
+
+#: src\prank\__init__.py:301
+msgid "The parser has rejected your masterpiece."
+msgstr "Parser đã từ chối kiệt tác của bạn."
+
+#: src\prank\__init__.py:302
+msgid "Your code is missing a comma and a personality."
+msgstr "Đoạn Code của bạn thiếu dấu phẩy và thiếu cá tính."
+
+#: src\prank\__init__.py:303
+msgid "The grammar of this script has been betrayed."
+msgstr "Ngữ pháp của kịch bản này đã bị sai lệch."
+
+#: src\prank\__init__.py:306
+msgid "Tabs and spaces have declared war."
+msgstr "Tab và Space đã tuyên chiến."
+
+#: src\prank\__init__.py:307
+msgid "Indentation is not optional, apparently."
+msgstr "Việc thụt lề dường như là bắt buộc."
+
+#: src\prank\__init__.py:308
+msgid "The code has a disagreement about spacing."
+msgstr "Đoạn code này có sự bất đồng về thu lề."
+
+#: src\prank\__init__.py:309
+msgid "Your indentation strategy has become a legal issue."
+msgstr "Chiến lược thụt lề của bạn đã trở thành vấn đề pháp lý."
+
+#: src\prank\__init__.py:310
+msgid "The block structure is currently in a civil war."
+msgstr "Cấu trúc khối hiện đang trong tình trạng nội chiến."
+
+#: src\prank\__init__.py:311
+msgid "The parser is offended by your visual choices."
+msgstr "Parser không hài lòng với lựa chọn hình ảnh của bạn."
+
+#: src\prank\__init__.py:314
+msgid "Nothing more to iterate. Literally."
+msgstr "Không còn gì để lặp lại nữa. Theo đúng nghĩa đen."
+
+#: src\prank\__init__.py:315
+msgid "The iterator has reached the end of the story."
+msgstr "Iterator đã kết thúc câu chuyện."
+
+#: src\prank\__init__.py:316
+msgid "There are no more values to harvest."
+msgstr "Không còn giá trị nào để thu hoạch nữa."
+
+#: src\prank\__init__.py:317
+msgid "The sequence is done talking."
+msgstr "Sequence đã kết thúc phần độc thoại của mình."
+
+#: src\prank\__init__.py:318
+msgid "The loop ended before your expectations did."
+msgstr "Vòng lặp kết thúc trước khi bạn kịp kỳ vọng."
+
+#: src\prank\__init__.py:319
+msgid "The iterable has gone to sleep."
+msgstr "Iterable đã chuyển sang trạng thái ngủ."
+
+#: src\prank\__init__.py:322
+msgid "The async universe has ended."
+msgstr "Thế giới bất đồng bộ đã kết thúc."
+
+#: src\prank\__init__.py:323
+msgid "The async iterator is done speaking."
+msgstr "Async iterator đã ngừng nói chuyện."
+
+#: src\prank\__init__.py:324
+msgid "The await chain has reached its final breath."
+msgstr "Chuỗi chờ đợi đã đi đến hồi kết."
+
+#: src\prank\__init__.py:325
+msgid "The event loop is no longer interested in continuing."
+msgstr "Vòng lặp sự kiện không còn muốn tiếp tục nữa."
+
+#: src\prank\__init__.py:326
+msgid "This coroutine decided to stop being dramatic."
+msgstr "Chương trình này quyết định ngừng làm quá lên."
+
+#: src\prank\__init__.py:327
+msgid "Async iteration has left the chat."
+msgstr "Quá trình lặp bất đồng bộ đã kết thúc cuộc trò chuyện."
+
+#: src\prank\__init__.py:330
+msgid "The server left you on read."
+msgstr "Server đã không nhận được tin nhắn của bạn."
+
+#: src\prank\__init__.py:331
+msgid "The remote host has decided not to connect."
+msgstr "Remote host đã quyết định không kết nối."
+
+#: src\prank\__init__.py:332
+msgid "Connection refused by the universe."
+msgstr "Sự kết nối bị vũ trụ từ chối."
+
+#: src\prank\__init__.py:333
+msgid "The port is currently pretending to be unavailable."
+msgstr "Hiện tại, cổng này đang giả vờ không khả dụng."
+
+#: src\prank\__init__.py:334
+msgid "The server has taken a very strong stance against you."
+msgstr "Server đã có lập trường rất cứng rắn chống lại bạn."
+
+#: src\prank\__init__.py:335
+msgid "This connection was rejected before it even began."
+msgstr "Sự kết nối này đã bị bác bỏ trước khi nó kịp bắt đầu."
+
+#: src\prank\__init__.py:338
+msgid "Connection rage-quit."
+msgstr "Thoát mạng giữa chừng vì tức giận."
+
+#: src\prank\__init__.py:339
+msgid "The socket decided to reset its dignity."
+msgstr "Ổ cắm điện đã quyết định khôi phục lại phẩm giá của mình."
+
+#: src\prank\__init__.py:340
+msgid "The connection was interrupted by pure spite."
+msgstr "Sự kết nối đã bị gián đoạn hoàn toàn do sự thù hận."
+
+#: src\prank\__init__.py:341
+msgid "The network has chosen to restart the relationship."
+msgstr "Mạng này đã quyết định khởi động lại mối quan hệ này."
+
+#: src\prank\__init__.py:342
+msgid "Your TCP handshake got ghosted."
+msgstr "Quá trình bắt tay của bạn đã bị gián đoạn."
+
+#: src\prank\__init__.py:343
+msgid "The remote host has been emotionally unavailable."
+msgstr "Remote host đã không thể hiện được cảm xúc của mình."
+
+#: src\prank\__init__.py:346
+msgid "The connection changed its mind."
+msgstr "Sự kết nối đó đã thay đổi ý định."
+
+#: src\prank\__init__.py:347
+msgid "The remote side quit the handshake."
+msgstr "Phía bên kia đã buông tay."
+
+#: src\prank\__init__.py:348
+msgid "Your connection has been unexpectedly canceled."
+msgstr "Kết nối của bạn đã bị ngắt đột ngột."
+
+#: src\prank\__init__.py:349
+msgid "The peer walked away mid-protocol."
+msgstr "Người đồng nghiệp đã bỏ đi giữa cuộc họp."
+
+#: src\prank\__init__.py:350
+msgid "The network was never committed to this conversation."
+msgstr "Mạng này chưa bao giờ thực sự cam kết tham gia vào cuộc thảo luận này."
+
+#: src\prank\__init__.py:351
+msgid "The socket has left the building."
+msgstr "Ổ cắm điện đã rời khỏi tòa nhà."
+
+#: src\prank\__init__.py:354
+msgid "Have you tried blaming the internet?"
+msgstr "Bạn đã thử đổ lỗi cho internet chưa?"
+
+#: src\prank\__init__.py:355
+msgid "The network has chosen chaos."
+msgstr "Mạng đã chọn sự hỗn loạn."
+
+#: src\prank\__init__.py:356
+msgid "Connection issues are not a personal attack, but they feel like one."
+msgstr "Các vấn đề về kết nối không phải là một cuộc tấn công cá nhân, nhưng chúng lại tạo cảm giác như vậy."
+
+#: src\prank\__init__.py:357
+msgid "The internet is briefly becoming an abstract concept."
+msgstr "Internet đang dần trở thành một khái niệm trừu tượng."
+
+#: src\prank\__init__.py:358
+msgid "This connection is currently in a suspicious mood."
+msgstr "Sự kết nối này hiện đang trong tình trạng đáng ngờ."
+
+#: src\prank\__init__.py:359
+msgid "The remote side has asserted its independence."
+msgstr "Phía bên kia đã khẳng định nền độc lập của mình."
+
+#: src\prank\__init__.py:362
+msgid "That's a folder. Nice try."
+msgstr "Đó là một thư mục. Cố gắng tốt đấy."
+
+#: src\prank\__init__.py:363
+msgid "You tried to treat a directory like a file. Bold."
+msgstr "Bạn đã cố gắng coi một thư mục như một file. Thật táo bạo."
+
+#: src\prank\__init__.py:364
+msgid "Directories are not for that kind of operation."
+msgstr "Thư mục không dành cho loại hành động đó."
+
+#: src\prank\__init__.py:365
+msgid "A folder was used where a file was expected. Puzzling."
+msgstr "Thay vì sử dụng một file, hệ thống lại sử dụng một thư mục. Thật khó hiểu."
+
+#: src\prank\__init__.py:366
+msgid "The OS is correcting your misunderstanding."
+msgstr "Hệ điều hành đang sửa chữa sự hiểu lầm của bạn."
+
+#: src\prank\__init__.py:367
+msgid "This path is a directory and has no interest in your plan."
+msgstr "Path này là một thư mục và không liên quan gì đến kế hoạch của bạn."
+
+#: src\prank\__init__.py:370
+msgid "Folders don't work that way."
+msgstr "Thư mục không hoạt động theo cách đó."
+
+#: src\prank\__init__.py:371
+msgid "That path is a directory, not a file. Obvious in hindsight."
+msgstr "Path đó là một thư mục, không phải là một file. Rõ ràng là vậy sau khi mọi chuyện đã xảy ra."
+
+#: src\prank\__init__.py:372
+msgid "This operation expects a file and gets a folder instead."
+msgstr "Thao tác này mong đợi một file nhưng lại nhận được một thư mục."
+
+#: src\prank\__init__.py:373
+msgid "The path insistently remains a directory."
+msgstr "Path này vẫn nhất quyết giữ nguyên là một thư mục."
+
+#: src\prank\__init__.py:374
+msgid "A folder is not pretending to be a file."
+msgstr "Thư mục không giả vờ là một file."
+
+#: src\prank\__init__.py:375
+msgid "The OS has pointed at the folder and laughed."
+msgstr "Hệ điều hành đã chỉ vào thư mục đó và cười."
+
+#: src\prank\__init__.py:378
+msgid "That file already exists. Like your bugs."
+msgstr "File đó đã tồn tại rồi. Giống như các bug của bạn vậy."
+
+#: src\prank\__init__.py:379
+msgid "The file refuses to be created twice."
+msgstr "File không chịu được việc bị tạo hai lần."
+
+#: src\prank\__init__.py:380
+msgid "This path already has a resident occupant."
+msgstr "Nơi này này hiện đã có người sinh sống."
+
+#: src\prank\__init__.py:381
+msgid "The file has already been there since before you wrote this code."
+msgstr "File đó đã tồn tại từ trước khi bạn viết đoạn code này."
+
+#: src\prank\__init__.py:382
+msgid "The filesystem does not allow duplicate destiny."
+msgstr "Filesystem không cho phép lưu trữ trùng lặp."
+
+#: src\prank\__init__.py:383
+msgid "The path is already occupied by a stubborn little ghost."
+msgstr "Con đường đã bị chiếm giữ bởi một hồn ma nhỏ cứng đầu."
+
+#: src\prank\__init__.py:386
+msgid "Something interrupted your masterpiece."
+msgstr "Có điều gì đó đã làm gián đoạn kiệt tác của bạn."
+
+#: src\prank\__init__.py:387
+msgid "The system call was rudely interrupted."
+msgstr "Lệnh gọi hệ thống đã bị gián đoạn một cách thô bạo."
+
+#: src\prank\__init__.py:388
+msgid "Your operation did not get to finish its monologue."
+msgstr "Chiến dịch của bạn vẫn chưa kịp kết thúc màn độc thoại của mình."
+
+#: src\prank\__init__.py:389
+msgid "The world has chosen to interrupt your flow."
+msgstr "Thế giới đã chọn cách làm gián đoạn dòng chảy cuộc sống của bạn."
+
+#: src\prank\__init__.py:390
+msgid "Something outside the program has done a dramatic stop."
+msgstr "Một sự cố bất ngờ nào đó bên ngoài chương trình đã xảy ra."
+
+#: src\prank\__init__.py:391
+msgid "This operation was canceled by fate and an OS signal."
+msgstr "Chiến dịch này đã bị hủy bỏ do số phận và tín hiệu từ hệ điều hành."
+
+#: src\prank\__init__.py:394
+msgid "The process vanished into thin air."
+msgstr "Process đó đã biến mất không dấu vết."
+
+#: src\prank\__init__.py:395
+msgid "The process ID is not returning to the party."
+msgstr "Mã định danh quy trình không được trả về cho bên liên quan."
+
+#: src\prank\__init__.py:396
+msgid "That process has become a ghost story."
+msgstr "Process đó đã trở thành một con ma."
+
+#: src\prank\__init__.py:397
+msgid "The process was here a second ago and now is not."
+msgstr "Process này vừa tồn tại cách đây một giây và giờ thì không còn nữa."
+
+#: src\prank\__init__.py:398
+msgid "A process lookup failed, and the universe is smug about it."
+msgstr "Tra cứu process đã thất bại, và vũ trụ tỏ ra khá tự mãn về điều đó."
+
+#: src\prank\__init__.py:399
+msgid "The PID has gone somewhere without leaving a map."
+msgstr "PID đã biến mất không dấu vết."
+
+#: src\prank\__init__.py:402
+msgid "The child process has run away."
+msgstr "Quá trình phát triển của đứa trẻ đã vượt khỏi tầm kiểm soát."
+
+#: src\prank\__init__.py:403
+msgid "Your subprocess has decided to leave early."
+msgstr "Đứa con của bạn đã quyết định rời đi sớm."
+
+#: src\prank\__init__.py:404
+msgid "The child process is not participating today."
+msgstr "Process con hôm nay quyết định không tham gia."
+
+#: src\prank\__init__.py:405
+msgid "The subprocess escaped before your code could finish."
+msgstr "Process con đã thoát trước khi code của bạn kịp hoàn thành."
+
+#: src\prank\__init__.py:406
+msgid "This child process has entered a rebellion phase."
+msgstr "Quá trình phát triển của đứa trẻ này đã bước vào giai đoạn nổi loạn."
+
+#: src\prank\__init__.py:407
+msgid "The worker process is not replying to calls anymore."
+msgstr "Quá trình xử lý của nhân viên hiện không còn phản hồi các cuộc gọi nữa."
+
+#: src\prank\__init__.py:410
+msgid "Whatever you wanted isn't here."
+msgstr "Những thứ bạn muốn đều không có ở đây."
+
+#: src\prank\__init__.py:411
+msgid "The lookup failed in a very dramatic way."
+msgstr "Quá trình tra cứu đã thất bại một cách thảm hại."
+
+#: src\prank\__init__.py:412
+msgid "Search results: 0, confidence: 0."
+msgstr "Kết quả tìm kiếm: 0, độ tin cậy: 0."
+
+#: src\prank\__init__.py:413
+msgid "The object has disappeared from the registry."
+msgstr "Object đã biến mất khỏi hệ thống đăng ký."
+
+#: src\prank\__init__.py:414
+msgid "The lookup ended with a sigh and no answer."
+msgstr "Việc tìm kiếm kết thúc bằng một tiếng thở dài và không có câu trả lời."
+
+#: src\prank\__init__.py:415
+msgid "This value was never found and never will be."
+msgstr "Giá trị này chưa từng được tìm thấy và sẽ không bao giờ được tìm thấy."
+
+#: src\prank\__init__.py:418
+msgid "That object has moved on."
+msgstr "Object đó đã rời đi rồi."
+
+#: src\prank\__init__.py:419
+msgid "The variable is still a ghost in memory."
+msgstr "Biến đó vẫn chỉ là một \"bóng ma\" trong bộ nhớ."
+
+#: src\prank\__init__.py:420
+msgid "This object has gone to a place your code cannot reach."
+msgstr "Object này đã di chuyển đến một vị trí mà chương trình của bạn không thể truy cập được."
+
+#: src\prank\__init__.py:421
+msgid "You are trying to reach an object that no longer exists."
+msgstr "Bạn đang cố gắng truy cập một object không còn tồn tại."
+
+#: src\prank\__init__.py:422
+msgid "The reference has left the building."
+msgstr "Người được nhắc đến đã rời khỏi tòa nhà."
+
+#: src\prank\__init__.py:423
+msgid "Your pointer is now wandering a dead memory lane."
+msgstr "Con trỏ của bạn hiện đang lang thang trên một con đường ký ức đã chết."
+
+#: src\prank\__init__.py:426
+msgid "The buffer is buffering... too much."
+msgstr "Bộ nhớ đệm đang tải quá nhiều dữ liệu."
+
+#: src\prank\__init__.py:427
+msgid "The buffer has reached its emotional limit."
+msgstr "Giới hạn chịu đựng về mặt cảm xúc đã đạt đến mức tối đa."
+
+#: src\prank\__init__.py:428
+msgid "This memory buffer is currently overwhelmed."
+msgstr "Bộ nhớ đệm hiện đang bị quá tải."
+
+#: src\prank\__init__.py:429
+msgid "The buffer is now experiencing a full-scale existential crisis."
+msgstr "Bộ nhớ đệm hiện đang trải qua một cuộc khủng hoảng hiện sinh trên quy mô lớn."
+
+#: src\prank\__init__.py:430
+msgid "The memory block has become dramatically unstable."
+msgstr "Khối bộ nhớ đã trở nên cực kỳ không ổn định."
+
+#: src\prank\__init__.py:431
+msgid "The buffer wishes to file a complaint."
+msgstr "Bộ nhớ đệm muốn nộp đơn khiếu nại."
+
+#: src\prank\__init__.py:434
+msgid "Math has filed a complaint."
+msgstr "Môn toán đã nộp đơn khiếu nại."
+
+#: src\prank\__init__.py:435
+msgid "Arithmetic has become a legal dispute."
+msgstr "Toán học đã trở thành một vấn đề tranh chấp pháp lý."
+
+#: src\prank\__init__.py:436
+msgid "The numbers have collectively rejected your logic."
+msgstr "Các con số đã đồng loạt bác bỏ lập luận của bạn."
+
+#: src\prank\__init__.py:437
+msgid "This calculation has become an emotional offense."
+msgstr "Cách tính toán này đã trở thành một sự xúc phạm về mặt cảm xúc."
+
+#: src\prank\__init__.py:438
+msgid "The arithmetic gods have decided to be petty."
+msgstr "Các vị thần toán học đã quyết định trở nên nhỏ nhen."
+
+#: src\prank\__init__.py:439
+msgid "Your numbers are not negotiating in good faith."
+msgstr "Những con số bạn đưa ra không thể hiện thiện chí đàm phán."
+
+#: src\prank\__init__.py:442
+msgid "Floating point strikes again."
+msgstr "Lỗi xảy ra một lần nữa với phép tính dấu phẩy động."
+
+#: src\prank\__init__.py:443
+msgid "The decimal point has lost its nerve."
+msgstr "Dấu thập phân đã mất hết can đảm."
+
+#: src\prank\__init__.py:444
+msgid "The float is not behaving well under pressure."
+msgstr "Phao hoạt động không ổn định dưới áp lực."
+
+#: src\prank\__init__.py:445
+msgid "This number has exceeded the limits of representation."
+msgstr "Con số này đã vượt quá giới hạn đại diện."
+
+#: src\prank\__init__.py:446
+msgid "The float is suffering from a very specific kind of chaos."
+msgstr "Chiếc xe diễu hành đang gặp phải một loại hỗn loạn rất đặc biệt."
+
+#: src\prank\__init__.py:447
+msgid "Binary floating point has become your enemy."
+msgstr "Số thực dấu phẩy động và số nhị phân đã trở thành kẻ thù của bạn."
+
+#: src\prank\__init__.py:450
+msgid "The operation is taking a coffee break."
+msgstr "Hành động này đang tạm nghỉ giải lao uống cà phê."
+
+#: src\prank\__init__.py:451
+msgid "The I/O call is currently unavailable."
+msgstr "Chức năng gọi I/O hiện không khả dụng."
+
+#: src\prank\__init__.py:452
+msgid "The system is politely refusing to block itself."
+msgstr "Hệ thống đang lịch sự từ chối tự chặn chính nó."
+
+#: src\prank\__init__.py:453
+msgid "The file descriptor is taking a little timeout."
+msgstr "Bộ mô tả file đang mất một chút thời gian chờ."
+
+#: src\prank\__init__.py:454
+msgid "The device is not ready, and the universe is not helping."
+msgstr "Thiết bị chưa sẵn sàng, và vũ trụ cũng không giúp đỡ gì."
+
+#: src\prank\__init__.py:455
+msgid "This I/O operation has decided not to cooperate today."
+msgstr "Thao tác I/O này hôm nay quyết định không hợp tác."
+
+#: src\prank\__init__.py:458
+msgid "The generator has retired peacefully."
+msgstr "Generator đã ngừng hoạt động một cách êm ái."
+
+#: src\prank\__init__.py:459
+msgid "The generator heard enough and left."
+msgstr "Generator nghe đủ rồi và bỏ đi."
+
+#: src\prank\__init__.py:460
+msgid "This generator has chosen a dignified exit."
+msgstr "Generator này đã chọn một cách kết thúc trang trọng."
+
+#: src\prank\__init__.py:461
+msgid "The generator has concluded its story without warning."
+msgstr "Generator đã kết thúc hành trình của mình mà không hề báo trước."
+
+#: src\prank\__init__.py:462
+msgid "A generator has closed itself with dramatic finality."
+msgstr "Một máy phát điện đã tự tắt một cách đột ngột."
+
+#: src\prank\__init__.py:463
+msgid "The iterator has simply decided to stop being useful."
+msgstr "Iterator này đơn giản là đã quyết định ngừng hữu ích."
+
+#: src\prank\__init__.py:466
+msgid "Congratulations. You confused Python itself."
+msgstr "Chúc mừng. Bạn đã làm cho chính Python bối rối."
+
+#: src\prank\__init__.py:467
+msgid "The interpreter has entered a state of existential doubt."
+msgstr "Interpreter đang rơi vào trạng thái hoài nghi về sự tồn tại."
+
+#: src\prank\__init__.py:468
+msgid "A system error means the internals are now judging you."
+msgstr "Lỗi hệ thống có nghĩa là các thành phần bên trong đang \"đánh giá\" bạn."
+
+#: src\prank\__init__.py:469
+msgid "The Python runtime has encountered a deep identity crisis."
+msgstr "Môi trường thực thi Python đang gặp phải một cuộc khủng hoảng nhận dạng nghiêm trọng."
+
+#: src\prank\__init__.py:470
+msgid "The interpreter is raising an eyebrow at your code."
+msgstr "Interpreter đang nhíu mày trước đoạn mã của bạn."
+
+#: src\prank\__init__.py:471
+msgid "The system is now asking if you really meant to do that."
+msgstr "Hệ thống hiện đang hỏi bạn có thực sự muốn làm điều đó không."
+
+#: src\prank\__init__.py:474
+msgid "See you next execution."
+msgstr "Hẹn gặp lại ở lần hành quyết tiếp theo."
+
+#: src\prank\__init__.py:475
+msgid "The process decided it was time to leave."
+msgstr "Process đó đã quyết định đã đến lúc phải rời đi."
+
+#: src\prank\__init__.py:476
+msgid "The program has exited with style."
+msgstr "Chương trình đã kết thúc một cách đầy ấn tượng."
+
+#: src\prank\__init__.py:477
+msgid "This program is ending before it learns an answer."
+msgstr "Chương trình này kết thúc trước khi tìm ra câu trả lời."
+
+#: src\prank\__init__.py:478
+msgid "A clean exit, but emotionally it was dramatic."
+msgstr "Một cuộc rút lui êm đẹp, nhưng về mặt cảm xúc thì rất kịch tính."
+
+#: src\prank\__init__.py:479
+msgid "The runtime is taking a final bow."
+msgstr "Thời lượng pin đang khép lại."
+
+#: src\prank\__init__.py:482
+msgid "Your imports have formed a loop and nobody knows how to leave."
+msgstr "Quá trình import của bạn đã tạo thành một vòng lặp và không ai biết cách thoát ra."
+
+#: src\prank\__init__.py:483
+msgid "The modules keep introducing each other in circles."
+msgstr "Các module cứ giới thiệu lẫn nhau theo vòng tròn."
+
+#: src\prank\__init__.py:484
+msgid "An import cycle: the dependency graph has tied itself in a knot."
+msgstr "Một vòng lặp import: biểu đồ phụ thuộc đã tự thắt nút."
+
+#: src\prank\__init__.py:485
+msgid "Your modules are passing the same import back and forth."
+msgstr "Các module của bạn đang truyền cùng một lệnh nhập khẩu qua lại."
+
+#: src\prank\__init__.py:486
+msgid "The import system has detected a very circular conversation."
+msgstr "Hệ thống import đã phát hiện một cuộc hội thoại rất vòng vo."
+
+#: src\prank\__init__.py:487
+msgid "These imports are going nowhere, quite literally."
+msgstr "Những package được import này sẽ không đi đâu cả, theo đúng nghĩa đen."
+
+#: src\prank\__init__.py:490
+msgid "Python is trying to shut down. Please let it have this one."
+msgstr "Python đang cố gắng tắt. Hãy để nó nhận lấy cái này."
+
+#: src\prank\__init__.py:491
+msgid "The interpreter is closing up and your code picked now to object."
+msgstr "Interpreter đang đóng lại và mã của bạn hiện đang được chọn để phản đối."
+
+#: src\prank\__init__.py:492
+msgid "Shutdown is in progress; your last task did not get the memo."
+msgstr "Quá trình tắt máy đang diễn ra; tác vụ cuối cùng của bạn chưa nhận được thông báo này."
+
+#: src\prank\__init__.py:493
+msgid "Python is putting the chairs away, but something is still running."
+msgstr "Python đang dọn dẹp ghế, nhưng một thứ gì đó vẫn đang chạy."
+
+#: src\prank\__init__.py:494
+msgid "The interpreter is leaving and cannot help you with this anymore."
+msgstr "Interpreter sắp rời đi và không thể giúp bạn thêm nữa."
+
+#: src\prank\__init__.py:495
+msgid "Your code waited until closing time to cause trouble."
+msgstr "Code của bạn đã chờ đến thời điểm đóng ứng dụng mới gây ra sự cố."
+
+#: src\prank\__init__.py:554
+msgid "You shouldn't have installed me."
+msgstr "Lẽ ra bạn không nên cài đặt tôi."
+
+#: src\prank\__init__.py:556
+msgid "Welcome, hope the bug comes your way."
+msgstr "Chào mừng, hy vọng một bug sẽ sớm xảy ra với bạn."
+
+#: src\prank\__init__.py:569
+msgid "Goodbye. See you after the next bug."
+msgstr "Tạm biệt. Hẹn gặp lại sau ở bug tiếp theo."
+
+#: src\prank\__init__.py:571
+msgid "Goodbye, hope you had fun."
+msgstr "Tạm biệt, hy vọng bạn đã có khoảng thời gian vui vẻ."
