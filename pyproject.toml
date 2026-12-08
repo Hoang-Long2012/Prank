@@ -56,15 +56,6 @@ Changelog = "https://github.com/Hoang-Long2012/Prank/blob/main/CHANGELOG.md"
 Disclaimer = "https://github.com/Hoang-Long2012/Prank/blob/main/DISCLAIMER.md"
 Contributing = "https://github.com/Hoang-Long2012/Prank/blob/main/CONTRIBUTING.md"
 
-[tool.setuptools.packages.find]
-where = ["src"]
-
-[tool.setuptools.package-dir]
-"" = "src"
-
-[tool.setuptools.package-data]
-prank = ["locale/*/LC_MESSAGES/*.mo"]
-
 [tool.uv]
 default-groups = ["dev"]
 link-mode = "copy"
@@ -106,8 +97,8 @@ show_missing = true
 skip_covered = true
 
 [build-system]
-requires = ["setuptools>=80"]
-build-backend = "setuptools.build_meta"
+requires = ["uv_build>=0.13.13,<0.14"]
+build-backend = "uv_build"
 
 [dependency-groups]
 quality = [
